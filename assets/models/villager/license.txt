@@ -1,0 +1,11 @@
+Model Information:
+* title:	Indian Farmer
+* source:	https://sketchfab.com/3d-models/indian-farmer-b9398d519ea7499ca844d81e2877206b
+* author:	Hariom Singh (https://sketchfab.com/hariom12345.hs)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Indian Farmer" (https://sketchfab.com/3d-models/indian-farmer-b9398d519ea7499ca844d81e2877206b) by Hariom Singh (https://sketchfab.com/hariom12345.hs) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
